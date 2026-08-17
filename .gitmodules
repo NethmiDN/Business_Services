@@ -1,0 +1,9 @@
+[submodule "User_Service"]
+	path = User_Service
+	url = https://github.com/NethmiDN/User_Service.git
+[submodule "Event_Service"]
+	path = Event_Service
+	url = https://github.com/NethmiDN/Event_Service.git
+[submodule "Media_Service"]
+	path = Media_Service
+	url = https://github.com/NethmiDN/Media_Service.git
